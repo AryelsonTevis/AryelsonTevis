@@ -1,7 +1,7 @@
 ### Olá eu sou o Aryelson Tevis ✌️
 
-💻 Desenvolvedor em formação (Java / Spring BBoot)  
-🎯 Foco: Back-end e aplicações web completas  
+💻 Desenvolvedor em formação (Java / Spring Boot)  
+🎯 Foco: Back-end e API'S
 
 ## Tecnologias que eu utilizo 📱
 <div style="display: inline_blok">
