@@ -1,6 +1,6 @@
 ### Olá eu sou o Aryelson Tevis ✌️
 
-💻 Desenvolvedor em formação (Java / Node.js)  
+💻 Desenvolvedor em formação (Java / Spring BBoot)  
 🎯 Foco: Back-end e aplicações web completas  
 
 ## Tecnologias que eu utilizo 📱
@@ -9,6 +9,8 @@
     <img align="center" alt="css" src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" />
     <img align="center" alt="java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
     <img align="center" alt="mysql" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+    <img align="center" alt="mysql" src="https://img.shields.io/badge/Spring-Boot?style=for-the-badge&logo=spring-boot&logoColor=white" />
+    
    
     
 </div><br>
